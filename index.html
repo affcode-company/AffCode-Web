@@ -1,0 +1,2912 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head><style>*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+/*
+! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com
+*/
+
+/*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  /* 1 */
+  border-width: 0;
+  /* 2 */
+  border-style: solid;
+  /* 2 */
+  border-color: #e5e7eb;
+  /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5;
+  /* 1 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */
+  -moz-tab-size: 4;
+  /* 3 */
+  -o-tab-size: 4;
+     tab-size: 4;
+  /* 3 */
+  font-family: Inter, sans-serif;
+  /* 4 */
+  font-feature-settings: normal;
+  /* 5 */
+  font-variation-settings: normal;
+  /* 6 */
+  -webkit-tap-highlight-color: transparent;
+  /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0;
+  /* 1 */
+  line-height: inherit;
+  /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0;
+  /* 1 */
+  color: inherit;
+  /* 2 */
+  border-top-width: 1px;
+  /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: JetBrains Mono, monospace;
+  /* 1 */
+  font-feature-settings: normal;
+  /* 2 */
+  font-variation-settings: normal;
+  /* 3 */
+  font-size: 1em;
+  /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0;
+  /* 1 */
+  border-color: inherit;
+  /* 2 */
+  border-collapse: collapse;
+  /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  /* 1 */
+  font-feature-settings: inherit;
+  /* 1 */
+  font-variation-settings: inherit;
+  /* 1 */
+  font-size: 100%;
+  /* 1 */
+  font-weight: inherit;
+  /* 1 */
+  line-height: inherit;
+  /* 1 */
+  letter-spacing: inherit;
+  /* 1 */
+  color: inherit;
+  /* 1 */
+  margin: 0;
+  /* 2 */
+  padding: 0;
+  /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button;
+  /* 1 */
+  background-color: transparent;
+  /* 2 */
+  background-image: none;
+  /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  outline-offset: -2px;
+  /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::-moz-placeholder, textarea::-moz-placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block;
+  /* 1 */
+  vertical-align: middle;
+  /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+
+.pointer-events-none {
+  pointer-events: none;
+}
+
+.absolute {
+  position: absolute;
+}
+
+.relative {
+  position: relative;
+}
+
+.sticky {
+  position: sticky;
+}
+
+.inset-0 {
+  inset: 0px;
+}
+
+.bottom-full {
+  bottom: 100%;
+}
+
+.left-1\/2 {
+  left: 50%;
+}
+
+.top-0 {
+  top: 0px;
+}
+
+.z-0 {
+  z-index: 0;
+}
+
+.z-10 {
+  z-index: 10;
+}
+
+.z-20 {
+  z-index: 20;
+}
+
+.z-30 {
+  z-index: 30;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mb-1 {
+  margin-bottom: 0.25rem;
+}
+
+.mb-1\.5 {
+  margin-bottom: 0.375rem;
+}
+
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mb-3 {
+  margin-bottom: 0.75rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mr-1 {
+  margin-right: 0.25rem;
+}
+
+.mr-2 {
+  margin-right: 0.5rem;
+}
+
+.mt-1 {
+  margin-top: 0.25rem;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.inline {
+  display: inline;
+}
+
+.flex {
+  display: flex;
+}
+
+.grid {
+  display: grid;
+}
+
+.hidden {
+  display: none;
+}
+
+.h-2\.5 {
+  height: 0.625rem;
+}
+
+.h-3\.5 {
+  height: 0.875rem;
+}
+
+.h-4 {
+  height: 1rem;
+}
+
+.h-5 {
+  height: 1.25rem;
+}
+
+.h-9 {
+  height: 2.25rem;
+}
+
+.h-auto {
+  height: auto;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.min-h-\[240px\] {
+  min-height: 240px;
+}
+
+.min-h-\[340px\] {
+  min-height: 340px;
+}
+
+.min-h-\[520px\] {
+  min-height: 520px;
+}
+
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.w-14 {
+  width: 3.5rem;
+}
+
+.w-2\.5 {
+  width: 0.625rem;
+}
+
+.w-3\.5 {
+  width: 0.875rem;
+}
+
+.w-4 {
+  width: 1rem;
+}
+
+.w-5 {
+  width: 1.25rem;
+}
+
+.w-9 {
+  width: 2.25rem;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.min-w-0 {
+  min-width: 0px;
+}
+
+.max-w-7xl {
+  max-width: 80rem;
+}
+
+.max-w-\[9rem\] {
+  max-width: 9rem;
+}
+
+.max-w-xs {
+  max-width: 20rem;
+}
+
+.flex-1 {
+  flex: 1 1 0%;
+}
+
+.shrink-0 {
+  flex-shrink: 0;
+}
+
+.-translate-x-1\/2 {
+  --tw-translate-x: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.translate-y-1 {
+  --tw-translate-y: 0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.select-none {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+
+.resize-none {
+  resize: none;
+}
+
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-1 {
+  gap: 0.25rem;
+}
+
+.gap-1\.5 {
+  gap: 0.375rem;
+}
+
+.gap-2 {
+  gap: 0.5rem;
+}
+
+.gap-2\.5 {
+  gap: 0.625rem;
+}
+
+.gap-3 {
+  gap: 0.75rem;
+}
+
+.gap-4 {
+  gap: 1rem;
+}
+
+.space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse));
+}
+
+.overflow-auto {
+  overflow: auto;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.whitespace-nowrap {
+  white-space: nowrap;
+}
+
+.whitespace-pre {
+  white-space: pre;
+}
+
+.whitespace-pre-wrap {
+  white-space: pre-wrap;
+}
+
+.break-words {
+  overflow-wrap: break-word;
+}
+
+.rounded {
+  border-radius: 0.25rem;
+}
+
+.rounded-2xl {
+  border-radius: 1rem;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.rounded-md {
+  border-radius: 0.375rem;
+}
+
+.rounded-xl {
+  border-radius: 0.75rem;
+}
+
+.rounded-t-lg {
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+.border {
+  border-width: 1px;
+}
+
+.border-b {
+  border-bottom-width: 1px;
+}
+
+.border-l {
+  border-left-width: 1px;
+}
+
+.border-r {
+  border-right-width: 1px;
+}
+
+.border-t {
+  border-top-width: 1px;
+}
+
+.border-amber-500\/20 {
+  border-color: rgb(245 158 11 / 0.2);
+}
+
+.border-amber-500\/30 {
+  border-color: rgb(245 158 11 / 0.3);
+}
+
+.border-cyan-500\/30 {
+  border-color: rgb(6 182 212 / 0.3);
+}
+
+.border-cyan-500\/40 {
+  border-color: rgb(6 182 212 / 0.4);
+}
+
+.border-emerald-500\/30 {
+  border-color: rgb(16 185 129 / 0.3);
+}
+
+.border-emerald-500\/40 {
+  border-color: rgb(16 185 129 / 0.4);
+}
+
+.border-indigo-500\/30 {
+  border-color: rgb(99 102 241 / 0.3);
+}
+
+.border-orange-500\/30 {
+  border-color: rgb(249 115 22 / 0.3);
+}
+
+.border-pink-500\/30 {
+  border-color: rgb(236 72 153 / 0.3);
+}
+
+.border-purple-500\/30 {
+  border-color: rgb(168 85 247 / 0.3);
+}
+
+.border-rose-500\/30 {
+  border-color: rgb(244 63 94 / 0.3);
+}
+
+.border-rose-500\/40 {
+  border-color: rgb(244 63 94 / 0.4);
+}
+
+.border-sky-500\/30 {
+  border-color: rgb(14 165 233 / 0.3);
+}
+
+.border-slate-700 {
+  --tw-border-opacity: 1;
+  border-color: rgb(51 65 85 / var(--tw-border-opacity, 1));
+}
+
+.border-slate-700\/70 {
+  border-color: rgb(51 65 85 / 0.7);
+}
+
+.border-slate-800 {
+  --tw-border-opacity: 1;
+  border-color: rgb(30 41 59 / var(--tw-border-opacity, 1));
+}
+
+.border-slate-800\/70 {
+  border-color: rgb(30 41 59 / 0.7);
+}
+
+.border-slate-800\/80 {
+  border-color: rgb(30 41 59 / 0.8);
+}
+
+.border-teal-500\/30 {
+  border-color: rgb(20 184 166 / 0.3);
+}
+
+.border-transparent {
+  border-color: transparent;
+}
+
+.bg-amber-500\/10 {
+  background-color: rgb(245 158 11 / 0.1);
+}
+
+.bg-amber-500\/15 {
+  background-color: rgb(245 158 11 / 0.15);
+}
+
+.bg-amber-500\/20 {
+  background-color: rgb(245 158 11 / 0.2);
+}
+
+.bg-amber-500\/80 {
+  background-color: rgb(245 158 11 / 0.8);
+}
+
+.bg-editor-code {
+  --tw-bg-opacity: 1;
+  background-color: rgb(11 17 32 / var(--tw-bg-opacity, 1));
+}
+
+.bg-editor-gutter {
+  --tw-bg-opacity: 1;
+  background-color: rgb(17 24 39 / var(--tw-bg-opacity, 1));
+}
+
+.bg-emerald-500\/10 {
+  background-color: rgb(16 185 129 / 0.1);
+}
+
+.bg-emerald-500\/15 {
+  background-color: rgb(16 185 129 / 0.15);
+}
+
+.bg-emerald-500\/20 {
+  background-color: rgb(16 185 129 / 0.2);
+}
+
+.bg-emerald-500\/80 {
+  background-color: rgb(16 185 129 / 0.8);
+}
+
+.bg-rose-500\/20 {
+  background-color: rgb(244 63 94 / 0.2);
+}
+
+.bg-rose-500\/80 {
+  background-color: rgb(244 63 94 / 0.8);
+}
+
+.bg-rose-950\/60 {
+  background-color: rgb(76 5 25 / 0.6);
+}
+
+.bg-slate-800 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 41 59 / var(--tw-bg-opacity, 1));
+}
+
+.bg-slate-900 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1));
+}
+
+.bg-slate-900\/90 {
+  background-color: rgb(15 23 42 / 0.9);
+}
+
+.bg-slate-950 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(2 6 23 / var(--tw-bg-opacity, 1));
+}
+
+.bg-slate-950\/40 {
+  background-color: rgb(2 6 23 / 0.4);
+}
+
+.bg-slate-950\/60 {
+  background-color: rgb(2 6 23 / 0.6);
+}
+
+.bg-slate-950\/70 {
+  background-color: rgb(2 6 23 / 0.7);
+}
+
+.bg-transparent {
+  background-color: transparent;
+}
+
+.bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+}
+
+.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+
+.from-emerald-500 {
+  --tw-gradient-from: #10b981 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(16 185 129 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.to-cyan-500 {
+  --tw-gradient-to: #06b6d4 var(--tw-gradient-to-position);
+}
+
+.to-teal-500 {
+  --tw-gradient-to: #14b8a6 var(--tw-gradient-to-position);
+}
+
+.p-2\.5 {
+  padding: 0.625rem;
+}
+
+.p-3 {
+  padding: 0.75rem;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.p-5 {
+  padding: 1.25rem;
+}
+
+.p-6 {
+  padding: 1.5rem;
+}
+
+.px-1\.5 {
+  padding-left: 0.375rem;
+  padding-right: 0.375rem;
+}
+
+.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}
+
+.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}
+
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
+.py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}
+
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}
+
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.py-4 {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.pb-1 {
+  padding-bottom: 0.25rem;
+}
+
+.pl-1 {
+  padding-left: 0.25rem;
+}
+
+.pr-2 {
+  padding-right: 0.5rem;
+}
+
+.pt-2 {
+  padding-top: 0.5rem;
+}
+
+.pt-3 {
+  padding-top: 0.75rem;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.font-mono {
+  font-family: JetBrains Mono, monospace;
+}
+
+.font-sans {
+  font-family: Inter, sans-serif;
+}
+
+.text-\[11px\] {
+  font-size: 11px;
+}
+
+.text-\[9px\] {
+  font-size: 9px;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.leading-relaxed {
+  line-height: 1.625;
+}
+
+.tracking-tight {
+  letter-spacing: -0.025em;
+}
+
+.tracking-wider {
+  letter-spacing: 0.05em;
+}
+
+.text-amber-300 {
+  --tw-text-opacity: 1;
+  color: rgb(252 211 77 / var(--tw-text-opacity, 1));
+}
+
+.text-amber-300\/90 {
+  color: rgb(252 211 77 / 0.9);
+}
+
+.text-amber-400 {
+  --tw-text-opacity: 1;
+  color: rgb(251 191 36 / var(--tw-text-opacity, 1));
+}
+
+.text-cyan-300 {
+  --tw-text-opacity: 1;
+  color: rgb(103 232 249 / var(--tw-text-opacity, 1));
+}
+
+.text-cyan-400 {
+  --tw-text-opacity: 1;
+  color: rgb(34 211 238 / var(--tw-text-opacity, 1));
+}
+
+.text-cyan-400\/80 {
+  color: rgb(34 211 238 / 0.8);
+}
+
+.text-cyan-400\/90 {
+  color: rgb(34 211 238 / 0.9);
+}
+
+.text-emerald-300 {
+  --tw-text-opacity: 1;
+  color: rgb(110 231 183 / var(--tw-text-opacity, 1));
+}
+
+.text-emerald-400 {
+  --tw-text-opacity: 1;
+  color: rgb(52 211 153 / var(--tw-text-opacity, 1));
+}
+
+.text-emerald-400\/90 {
+  color: rgb(52 211 153 / 0.9);
+}
+
+.text-indigo-400 {
+  --tw-text-opacity: 1;
+  color: rgb(129 140 248 / var(--tw-text-opacity, 1));
+}
+
+.text-orange-400 {
+  --tw-text-opacity: 1;
+  color: rgb(251 146 60 / var(--tw-text-opacity, 1));
+}
+
+.text-pink-400 {
+  --tw-text-opacity: 1;
+  color: rgb(244 114 182 / var(--tw-text-opacity, 1));
+}
+
+.text-purple-400 {
+  --tw-text-opacity: 1;
+  color: rgb(192 132 252 / var(--tw-text-opacity, 1));
+}
+
+.text-rose-200 {
+  --tw-text-opacity: 1;
+  color: rgb(254 205 211 / var(--tw-text-opacity, 1));
+}
+
+.text-rose-200\/90 {
+  color: rgb(254 205 211 / 0.9);
+}
+
+.text-rose-300 {
+  --tw-text-opacity: 1;
+  color: rgb(253 164 175 / var(--tw-text-opacity, 1));
+}
+
+.text-rose-400 {
+  --tw-text-opacity: 1;
+  color: rgb(251 113 133 / var(--tw-text-opacity, 1));
+}
+
+.text-sky-400 {
+  --tw-text-opacity: 1;
+  color: rgb(56 189 248 / var(--tw-text-opacity, 1));
+}
+
+.text-slate-100 {
+  --tw-text-opacity: 1;
+  color: rgb(241 245 249 / var(--tw-text-opacity, 1));
+}
+
+.text-slate-200 {
+  --tw-text-opacity: 1;
+  color: rgb(226 232 240 / var(--tw-text-opacity, 1));
+}
+
+.text-slate-300 {
+  --tw-text-opacity: 1;
+  color: rgb(203 213 225 / var(--tw-text-opacity, 1));
+}
+
+.text-slate-400 {
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity, 1));
+}
+
+.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1));
+}
+
+.text-slate-950 {
+  --tw-text-opacity: 1;
+  color: rgb(2 6 23 / var(--tw-text-opacity, 1));
+}
+
+.text-teal-400 {
+  --tw-text-opacity: 1;
+  color: rgb(45 212 191 / var(--tw-text-opacity, 1));
+}
+
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.caret-emerald-400 {
+  caret-color: #34d399;
+}
+
+.opacity-0 {
+  opacity: 0;
+}
+
+.shadow-inner {
+  --tw-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: inset 0 2px 4px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-xl {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-emerald-500\/20 {
+  --tw-shadow-color: rgb(16 185 129 / 0.2);
+  --tw-shadow: var(--tw-shadow-colored);
+}
+
+.backdrop-blur {
+  --tw-backdrop-blur: blur(8px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}
+
+.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.duration-150 {
+  transition-duration: 150ms;
+}
+
+.selection\:bg-emerald-500\/30 *::-moz-selection {
+  background-color: rgb(16 185 129 / 0.3);
+}
+
+.selection\:bg-emerald-500\/30 *::selection {
+  background-color: rgb(16 185 129 / 0.3);
+}
+
+.selection\:text-emerald-200 *::-moz-selection {
+  --tw-text-opacity: 1;
+  color: rgb(167 243 208 / var(--tw-text-opacity, 1));
+}
+
+.selection\:text-emerald-200 *::selection {
+  --tw-text-opacity: 1;
+  color: rgb(167 243 208 / var(--tw-text-opacity, 1));
+}
+
+.selection\:bg-emerald-500\/30::-moz-selection {
+  background-color: rgb(16 185 129 / 0.3);
+}
+
+.selection\:bg-emerald-500\/30::selection {
+  background-color: rgb(16 185 129 / 0.3);
+}
+
+.selection\:text-emerald-200::-moz-selection {
+  --tw-text-opacity: 1;
+  color: rgb(167 243 208 / var(--tw-text-opacity, 1));
+}
+
+.selection\:text-emerald-200::selection {
+  --tw-text-opacity: 1;
+  color: rgb(167 243 208 / var(--tw-text-opacity, 1));
+}
+
+.placeholder\:text-slate-600::-moz-placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1));
+}
+
+.placeholder\:text-slate-600::placeholder {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1));
+}
+
+.hover\:border-rose-700\/50:hover {
+  border-color: rgb(190 18 60 / 0.5);
+}
+
+.hover\:border-slate-700:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(51 65 85 / var(--tw-border-opacity, 1));
+}
+
+.hover\:bg-amber-500\/10:hover {
+  background-color: rgb(245 158 11 / 0.1);
+}
+
+.hover\:bg-cyan-500\/10:hover {
+  background-color: rgb(6 182 212 / 0.1);
+}
+
+.hover\:bg-emerald-500\/10:hover {
+  background-color: rgb(16 185 129 / 0.1);
+}
+
+.hover\:bg-emerald-500\/35:hover {
+  background-color: rgb(16 185 129 / 0.35);
+}
+
+.hover\:bg-indigo-500\/10:hover {
+  background-color: rgb(99 102 241 / 0.1);
+}
+
+.hover\:bg-orange-500\/10:hover {
+  background-color: rgb(249 115 22 / 0.1);
+}
+
+.hover\:bg-pink-500\/10:hover {
+  background-color: rgb(236 72 153 / 0.1);
+}
+
+.hover\:bg-purple-500\/10:hover {
+  background-color: rgb(168 85 247 / 0.1);
+}
+
+.hover\:bg-rose-500\/10:hover {
+  background-color: rgb(244 63 94 / 0.1);
+}
+
+.hover\:bg-rose-500\/30:hover {
+  background-color: rgb(244 63 94 / 0.3);
+}
+
+.hover\:bg-rose-500\/40:hover {
+  background-color: rgb(244 63 94 / 0.4);
+}
+
+.hover\:bg-rose-900\/50:hover {
+  background-color: rgb(136 19 55 / 0.5);
+}
+
+.hover\:bg-sky-500\/10:hover {
+  background-color: rgb(14 165 233 / 0.1);
+}
+
+.hover\:bg-slate-700:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(51 65 85 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:bg-slate-800:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 41 59 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:bg-teal-500\/10:hover {
+  background-color: rgb(20 184 166 / 0.1);
+}
+
+.hover\:from-emerald-400:hover {
+  --tw-gradient-from: #34d399 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(52 211 153 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.hover\:to-teal-400:hover {
+  --tw-gradient-to: #2dd4bf var(--tw-gradient-to-position);
+}
+
+.hover\:text-rose-300:hover {
+  --tw-text-opacity: 1;
+  color: rgb(253 164 175 / var(--tw-text-opacity, 1));
+}
+
+.hover\:text-slate-200:hover {
+  --tw-text-opacity: 1;
+  color: rgb(226 232 240 / var(--tw-text-opacity, 1));
+}
+
+.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.active\:scale-95:active {
+  --tw-scale-x: .95;
+  --tw-scale-y: .95;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+@media (min-width: 640px) {
+  .sm\:block {
+    display: block;
+  }
+
+  .sm\:inline {
+    display: inline;
+  }
+
+  .sm\:min-h-\[430px\] {
+    min-height: 430px;
+  }
+
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sm\:px-6 {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .sm\:py-6 {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+
+  .sm\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .md\:grid-cols-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:col-span-5 {
+    grid-column: span 5 / span 5;
+  }
+
+  .lg\:col-span-7 {
+    grid-column: span 7 / span 7;
+  }
+
+  .lg\:grid-cols-12 {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AffCode Studio - Editor & Interpreter (.af)</title>
+    <!-- Tailwind CSS via CDN -->
+    <script>window.tailwind={}</script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        editor: {
+                            bg: '#0f172a',
+                            panel: '#1e293b',
+                            border: '#334155',
+                            code: '#0b1120',
+                            gutter: '#111827',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Kustomisasi scrollbar agar selaras dengan tema gelap */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+        /* Sinkronisasi tinggi baris, font, dan padding antara nomor baris, backdrop highlight, dan textarea */
+        .code-metrics {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.925rem;
+            line-height: 1.6rem;
+            letter-spacing: 0;
+        }
+        /* Baris error pada backdrop */
+        .error-line-bg {
+            background-color: rgba(244, 63, 94, 0.22);
+            border-left: 3px solid #f43f5e;
+        }
+        /* Baris normal pada backdrop */
+        .normal-line-bg {
+            border-left: 3px solid transparent;
+        }
+        /* Animasi halus untuk tooltip */
+        .tooltip-trigger:hover .tooltip-content {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+    </style>
+<style>#codeEditor{color:transparent!important;-webkit-text-fill-color:transparent;caret-color:#fff;background:transparent!important}
+#highlightBackdrop{color:#f1f5f9;white-space:pre}#highlightBackdrop div{white-space:pre;padding-left:13px}
+#codeEditor::selection{background:rgba(96,165,250,.35)}</style><style>#editorSection>div:first-child{flex-wrap:wrap;gap:6px}#editorSection>div:first-child>div{flex-wrap:wrap}</style></head>
+<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col selection:bg-emerald-500/30 selection:text-emerald-200">
+
+    <!-- Header Utama -->
+    <header class="bg-slate-900/90 backdrop-blur border-b border-slate-800 sticky top-0 z-30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- Logo & Judul -->
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-cyan-500 flex items-center justify-center shadow-lg shadow-emerald-500/20">
+                    <svg class="w-5 h-5 text-slate-950" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+                    </svg>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <h1 class="text-lg sm:text-xl font-bold tracking-tight text-white">AffCode Studio</h1>
+                        <span class="px-2 py-0.5 text-xs font-mono font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 rounded-full">.af</span>
+                    </div>
+                    <p class="text-xs text-slate-400 hidden sm:block">IDE & Interpreter untuk Bahasa Pemrograman AffCode</p>
+                </div>
+            </div>
+
+            <!-- Tombol Aksi Header -->
+            <div class="flex items-center gap-2">
+                <button id="btnToggleCheatsheet" type="button" class="px-3 py-2 text-xs sm:text-sm font-medium rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition flex items-center gap-1.5" title="Tampilkan atau sembunyikan kamus singkat">
+                    <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                    </svg>
+                    <span class="hidden sm:inline">Kamus</span>
+                </button>
+                <button id="btnReset" type="button" class="px-3 py-2 text-xs sm:text-sm font-medium rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+                    Reset Contoh
+                </button>
+                <button id="btnClear" type="button" class="px-3 py-2 text-xs sm:text-sm font-medium rounded-lg bg-slate-800 hover:bg-rose-900/50 hover:text-rose-300 hover:border-rose-700/50 text-slate-300 border border-slate-700 transition">
+                    Hapus
+                </button>
+                <button id="btnStop" type="button" class="hidden px-3.5 py-2 text-xs sm:text-sm font-semibold rounded-lg bg-rose-500/20 hover:bg-rose-500/30 text-rose-300 border border-rose-500/40 transition items-center gap-1.5 active:scale-95">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                        <rect x="6" y="6" width="12" height="12" rx="2" />
+                    </svg>
+                    Hentikan
+                </button>
+                <button id="btnRun" type="button" class="px-4 py-2 text-xs sm:text-sm font-semibold rounded-lg bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 shadow-lg shadow-emerald-500/20 transition flex items-center gap-1.5 active:scale-95">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    Jalankan
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Konten Utama -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-4 sm:py-6 flex flex-col gap-4">
+
+        <!-- Toolbar Tombol Cepat (Quick Insert Keywords) -->
+        <section class="bg-slate-900 border border-slate-800 rounded-xl p-3 shadow-sm">
+            <div class="flex items-center justify-between mb-2">
+                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                    </svg>
+                    Tombol Cepat Keyword AffCode
+                </span>
+                <span class="text-[11px] text-slate-500 hidden sm:inline">Klik untuk menyisipkan ke posisi kursor</span>
+            </div>
+            <div id="quickToolbar" class="flex flex-wrap gap-2"></div>
+        </section>
+
+        <!-- Grid Utama: Editor + Output -->
+        <div class="flex-1 grid grid-cols-1 lg:grid-cols-12 gap-4 min-h-[520px]">
+
+            <!-- Kolom Editor Kode -->
+            <section id="editorSection" class="lg:col-span-7 flex flex-col bg-slate-900 border border-slate-800 rounded-xl overflow-hidden shadow-lg">
+                <!-- Tab Bar Editor -->
+                <div class="bg-slate-950/60 border-b border-slate-800 px-4 py-2.5 flex items-center justify-between">
+                    <div class="flex items-center gap-2">
+                        <div class="flex items-center gap-1.5 mr-2">
+                            <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                            <span class="w-2.5 h-2.5 rounded-full bg-amber-500/80"></span>
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
+                        </div>
+                        <select id="fileSelect" aria-label="Berkas" class="text-xs font-mono text-slate-200 bg-slate-800 px-2 py-1 rounded-md border border-slate-700/70 max-w-[9rem]"></select><span id="renameBox" class="hidden items-center gap-1"><input id="renameInput" aria-label="Nama baru" autocapitalize="off" autocomplete="off" class="text-xs font-mono bg-slate-800 text-slate-200 border border-slate-700 rounded-md px-2 py-1 w-28"><button id="renameOk" type="button" class="text-xs text-emerald-300 px-2 py-1 border border-emerald-500/30 rounded-md">OK</button><button id="renameCancel" type="button" class="text-xs text-slate-400 px-1">✕</button></span><button id="btnRename" type="button" aria-label="Ganti nama berkas" class="text-xs text-slate-200 bg-slate-800 px-2 py-1 rounded-md border border-slate-700 whitespace-nowrap">✎ Nama</button><button id="btnNew" type="button" class="text-xs font-semibold text-emerald-300 bg-emerald-500/10 px-2 py-1 rounded-md border border-emerald-500/30 whitespace-nowrap">+ File Baru</button>
+                        <span id="errorBadge" class="hidden px-2 py-0.5 text-[11px] font-semibold rounded-full bg-rose-500/20 text-rose-300 border border-rose-500/40">0 Error</span>
+                    </div>
+                    <span id="cursorStatus" class="whitespace-nowrap text-[11px] font-mono text-slate-400">Baris 1, Kolom 1</span>
+                </div>
+
+                <!-- Area Editor dengan Nomor Baris & Backdrop Highlight Error -->
+                <div class="relative flex-1 flex bg-editor-code min-h-[340px] sm:min-h-[430px] overflow-hidden">
+                    <!-- Gutter Nomor Baris -->
+                    <div id="lineNumbers" aria-hidden="true" class="select-none bg-editor-gutter text-slate-500 text-right py-4 border-r border-slate-800/80 code-metrics overflow-hidden shrink-0 w-14 z-20">
+                    </div>
+
+                    <!-- Wrapper Backdrop + Textarea -->
+                    <div class="relative flex-1 overflow-hidden">
+                        <!-- Backdrop Highlight Baris Merah (di belakang textarea) -->
+                        <div id="highlightBackdrop" aria-hidden="true" class="pointer-events-none absolute inset-0 py-4 overflow-hidden code-metrics z-0">
+                        </div>
+
+                        <!-- Textarea Kode (background transparan agar sorotan merah terlihat) -->
+                        <textarea id="codeEditor" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" wrap="off"
+                            class="relative z-10 w-full h-full bg-transparent text-slate-100 caret-emerald-400 py-4 px-4 code-metrics resize-none focus:outline-none overflow-auto whitespace-pre"
+                            placeholder="Tulis kode AffCode di sini..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Footer Editor -->
+                <div class="bg-slate-950/60 border-t border-slate-800 px-4 py-1.5 flex items-center justify-between text-[11px] text-slate-500">
+                    <span>Tekan <kbd class="px-1.5 py-0.5 bg-slate-800 rounded text-slate-300 font-mono">Ctrl + Enter</kbd> untuk menjalankan</span>
+                    <span class="font-mono text-emerald-400/90">AffCode v1.4.0 Release</span>
+                </div>
+            </section>
+
+            <!-- Kolom Output & Grafik -->
+            <section id="outputSection" class="lg:col-span-5 flex flex-col bg-slate-900 border border-slate-800 rounded-xl overflow-hidden shadow-lg">
+                <!-- Tab Panel Output -->
+                <div class="bg-slate-950/60 border-b border-slate-800 px-2 pt-2 flex items-center justify-between gap-2">
+                    <div class="flex items-center gap-1">
+                        <button id="tabConsole" type="button" class="px-3.5 py-2 text-xs font-semibold rounded-t-lg border-t border-l border-r border-slate-800 bg-slate-900 text-emerald-400 flex items-center gap-1.5 transition">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z" />
+                            </svg>
+                            Output
+                        </button>
+                        <button id="tabChart" type="button" class="px-3.5 py-2 text-xs font-medium rounded-t-lg border-t border-l border-r border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-1.5 transition">
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+                            </svg>
+                            Grafik
+                            
+                        </button>
+                    </div>
+                    <button id="btnClearOutput" type="button" class="mb-1.5 mr-1 px-2.5 py-1 text-[11px] font-medium rounded-md text-slate-400 hover:text-slate-200 hover:bg-slate-800 border border-transparent hover:border-slate-700 transition">
+                        Hapus Output
+                    </button>
+                </div>
+
+                <!-- Isi Tab Console Output -->
+                <div id="consoleView" class="flex-1 flex flex-col p-4 bg-slate-950/40 overflow-auto min-h-[240px]">
+                    <div id="outputLog" class="font-mono text-sm space-y-2 flex-1">
+                        <p class="text-slate-500 italic">Klik tombol "Jalankan" untuk melihat hasil eksekusi kode AffCode.</p>
+                    </div>
+                    <!-- Ringkasan Variabel Tersimpan -->
+                    <div id="varsBox" class="mt-4 pt-3 border-t border-slate-800/80 hidden">
+                        <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 mb-2">Variabel Tersimpan</p>
+                        <div id="varsList" class="flex flex-wrap gap-2"></div>
+                    </div>
+                </div>
+
+                <!-- Isi Tab Grafik (Placeholder Versi Rilis) -->
+                <div id="chartView" class="hidden flex-1 flex-col p-4 gap-3 bg-slate-950/40 overflow-auto min-h-[240px]"></div>
+
+                <!-- Status Eksekusi -->
+                <div id="execStatusBar" class="bg-slate-950/60 border-t border-slate-800 px-4 py-1.5 flex items-center justify-between text-[11px] text-slate-400">
+                    <span id="execStatusText">Siap dijalankan</span>
+                    <span id="saveStatus" class="text-[11px] text-slate-400 whitespace-nowrap"></span>
+<span id="execTime" class="font-mono text-slate-500">- ms</span>
+                </div>
+            </section>
+        </div>
+
+        <!-- Panel Kamus Singkat / Cheatsheet (Dapat disembunyikan) -->
+        <section id="cheatsheetPanel" class="bg-slate-900 border border-slate-800 rounded-xl p-4 shadow-sm transition-all">
+            <div class="flex items-center justify-between mb-3">
+                <h2 class="text-sm font-semibold text-white flex items-center gap-2">
+                    <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                    </svg>
+                    Kamus Singkat Sintaks AffCode
+                </h2>
+                <button id="btnCloseCheatsheet" type="button" class="text-xs text-slate-400 hover:text-slate-200 px-2 py-1 rounded hover:bg-slate-800 transition">
+                    Sembunyikan
+                </button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-2.5 text-xs">
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5"><code class="text-emerald-400 font-mono font-semibold">import grafikb / grafikl</code><p class="text-slate-400 mt-1">Wajib sebelum grafik. <code class="text-slate-300">grafikb{a, b}</code> batang, <code class="text-slate-300">grafikl{a, b}</code> garis.</p></div>
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5">
+                    <code class="text-emerald-400 font-mono font-semibold">$nama.af</code>
+                    <p class="text-slate-400 mt-1">Penanda file utama program (misal <code class="text-slate-300">$main.af</code> atau <code class="text-slate-300">$tes.af</code>).</p>
+                </div>
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5">
+                    <code class="text-cyan-400 font-mono font-semibold">/</code>
+                    <p class="text-slate-400 mt-1">Pengganti tanda sama dengan (<code class="text-slate-300">=</code>) untuk variabel &amp; kondisi.</p>
+                </div>
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5">
+                    <code class="text-amber-400 font-mono font-semibold">printl{...}</code>
+                    <p class="text-slate-400 mt-1">Cetak teks (<em>letter</em>). Mendukung <code class="text-slate-300">{variabel}</code>.</p>
+                </div>
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5">
+                    <code class="text-sky-400 font-mono font-semibold">printn{...}</code>
+                    <p class="text-slate-400 mt-1">Cetak angka (<em>number</em>) atau isi variabel angka.</p>
+                </div>
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5">
+                    <code class="text-teal-400 font-mono font-semibold">inputt{...}</code>
+                    <p class="text-slate-400 mt-1">Input teks (<em>teks</em>/string) dari pengguna.</p>
+                </div>
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5">
+                    <code class="text-indigo-400 font-mono font-semibold">inputn{...}</code>
+                    <p class="text-slate-400 mt-1">Input angka (<em>number</em>) dengan validasi otomatis.</p>
+                </div>
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5">
+                    <code class="text-purple-400 font-mono font-semibold">upr{angka}</code>
+                    <p class="text-slate-400 mt-1"><em>Upper</em> — lebih besar dari angka batas.</p>
+                </div>
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5">
+                    <code class="text-pink-400 font-mono font-semibold">udr{angka}</code>
+                    <p class="text-slate-400 mt-1"><em>Under</em> — lebih kecil dari angka batas.</p>
+                </div>
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5">
+                    <code class="text-rose-400 font-mono font-semibold">ifm ... :</code>
+                    <p class="text-slate-400 mt-1"><em>If mengorbankan</em> — jalankan blok jika kondisi benar.</p>
+                </div>
+                <div class="bg-slate-950/70 border border-slate-800/80 rounded-lg p-2.5">
+                    <code class="text-orange-400 font-mono font-semibold">elseb:</code>
+                    <p class="text-slate-400 mt-1"><em>Else balik</em> — blok alternatif jika <code class="text-slate-300">ifm</code> salah.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Kode contoh default ($tes.af)
+        const DEFAULT_CODE = `$tes.af
+printl{Halo, selamat datang!}
+nama / inputt{Namanya siapa: }
+printl{Halo, {nama}}
+umur / inputn{umur: }
+
+ifm umur / upr{18}:
+    printl{Lolos!}
+elseb:
+    printl{Gagal}`;
+
+        // Daftar tombol cepat keyword
+        const QUICK_KEYWORDS = [
+            { label: '$main.af', insert: '$main.af\n', tip: 'Header file utama AffCode', color: 'text-emerald-400 border-emerald-500/30 hover:bg-emerald-500/10' },
+            { label: '/', insert: ' / ', tip: 'Operator sama dengan (=)', color: 'text-cyan-400 border-cyan-500/30 hover:bg-cyan-500/10' },
+            ...['+','-','#'].map(o=>({ label: o, insert: ` ${o} `, tip: {'+':'Tambah','-':'Kurang','#':'Kali'}[o], color: 'text-cyan-400 border-cyan-500/30 hover:bg-cyan-500/10' })),
+            ...['b','l'].map(t => ({ label: `import grafik${t}`, insert: `import grafik${t}\n`, tip: 'Aktifkan grafik', color: 'text-emerald-400 border-emerald-500/30' })),
+            { label: 'grafikb{}', insert: 'grafikb{}', cursorOffset: -1, tip: 'Grafik batang', color: 'text-emerald-400 border-emerald-500/30' },
+            { label: 'grafikl{}', insert: 'grafikl{}', cursorOffset: -1, tip: 'Grafik garis', color: 'text-emerald-400 border-emerald-500/30' },
+            { label: 'printl{}', insert: 'printl{}', cursorOffset: -1, tip: 'Cetak teks (letter)', color: 'text-amber-400 border-amber-500/30 hover:bg-amber-500/10' },
+            { label: 'printn{}', insert: 'printn{}', cursorOffset: -1, tip: 'Cetak angka (number)', color: 'text-sky-400 border-sky-500/30 hover:bg-sky-500/10' },
+            { label: 'inputt{}', insert: 'inputt{}', cursorOffset: -1, tip: 'Input teks (teks/string)', color: 'text-teal-400 border-teal-500/30 hover:bg-teal-500/10' },
+            { label: 'inputn{}', insert: 'inputn{}', cursorOffset: -1, tip: 'Input angka (number)', color: 'text-indigo-400 border-indigo-500/30 hover:bg-indigo-500/10' },
+            { label: 'ifm', insert: 'ifm ', tip: 'Jika mengorbankan (percabangan)', color: 'text-rose-400 border-rose-500/30 hover:bg-rose-500/10' },
+            { label: 'upr{}', insert: 'upr{}', cursorOffset: -1, tip: 'Upper (lebih besar dari)', color: 'text-purple-400 border-purple-500/30 hover:bg-purple-500/10' },
+            { label: 'udr{}', insert: 'udr{}', cursorOffset: -1, tip: 'Under (lebih kecil dari)', color: 'text-pink-400 border-pink-500/30 hover:bg-pink-500/10' },
+            { label: 'elseb:', insert: 'elseb:\n    ', tip: 'Balik / else (alternatif)', color: 'text-orange-400 border-orange-500/30 hover:bg-orange-500/10' },
+        ];
+
+        // State global untuk menyimpan daftar nomor baris yang memiliki error
+        let errorLinesSet = new Set();
+        // State eksekusi async & pembatalan input inline
+        let activeRunId = 0;
+        let isRunning = false;
+        let cancelPendingInput = null;
+
+        // Referensi elemen DOM
+        const codeEditor = document.getElementById('codeEditor');
+        const lineNumbers = document.getElementById('lineNumbers');
+        const highlightBackdrop = document.getElementById('highlightBackdrop');
+        const cursorStatus = document.getElementById('cursorStatus');
+        const errorBadge = document.getElementById('errorBadge');
+        const quickToolbar = document.getElementById('quickToolbar');
+        const outputLog = document.getElementById('outputLog');
+        const varsBox = document.getElementById('varsBox');
+        const varsList = document.getElementById('varsList');
+        const execStatusText = document.getElementById('execStatusText');
+        const execTime = document.getElementById('execTime');
+        const btnRun = document.getElementById('btnRun');
+        const btnStop = document.getElementById('btnStop');
+        const btnClearOutput = document.getElementById('btnClearOutput');
+        const btnReset = document.getElementById('btnReset');
+        const btnClear = document.getElementById('btnClear');
+        const tabConsole = document.getElementById('tabConsole');
+        const tabChart = document.getElementById('tabChart');
+        const consoleView = document.getElementById('consoleView');
+        const chartView = document.getElementById('chartView');
+        const cheatsheetPanel = document.getElementById('cheatsheetPanel');
+        const btnToggleCheatsheet = document.getElementById('btnToggleCheatsheet');
+        const btnCloseCheatsheet = document.getElementById('btnCloseCheatsheet');
+
+        // Render tombol cepat ke toolbar
+        function initQuickToolbar() {
+            QUICK_KEYWORDS.forEach(item => {
+                const wrapper = document.createElement('div');
+                wrapper.className = 'relative tooltip-trigger';
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = item.label;
+                btn.className = `px-3 py-1.5 font-mono text-xs font-semibold rounded-lg bg-slate-950 border transition active:scale-95 ${item.color}`;
+                btn.addEventListener('click', () => insertAtCursor(item.insert, item.cursorOffset || 0));
+
+                const tooltip = document.createElement('div');
+                tooltip.className = 'tooltip-content pointer-events-none opacity-0 translate-y-1 transition-all duration-150 absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-2.5 py-1 rounded-md bg-slate-800 border border-slate-700 text-[11px] text-slate-200 whitespace-nowrap shadow-xl z-20';
+                tooltip.textContent = item.tip;
+
+                wrapper.appendChild(btn);
+                wrapper.appendChild(tooltip);
+                quickToolbar.appendChild(wrapper);
+            });
+        }
+
+        const store = { get() { try { return JSON.parse(localStorage.getItem('af_files')); } catch (e) { return null; } },
+            set(v) { try { localStorage.setItem('af_files', JSON.stringify(v)); return true; } catch (e) { return false; } } };
+        let data = null;
+        function save() {
+            if (!data) return;
+            data.files[data.now] = codeEditor.value;
+            document.getElementById('saveStatus').textContent = store.set(data) ? '✓ Tersimpan' : '⚠ Gagal simpan';
+        }
+        function openFile(name) {
+            stopExecution();
+            data.now = name;
+            document.getElementById('fileSelect').replaceChildren(...Object.keys(data.files).map(n => new Option(n, n, false, n === name)));
+            codeEditor.value = data.files[name];
+            errorLinesSet.clear(); renderEditorOverlays(); updateCursorPosition();
+        }
+        function newFile() {
+            let k = 1; while (`berkas${k}.af` in data.files) k++;
+            data.files[`berkas${k}.af`] = `$berkas${k}.af\n`;
+            openFile(`berkas${k}.af`);
+        }
+        function showRename(on) {
+            const el = id => document.getElementById(id);
+            el('renameBox').classList.toggle('hidden', !on); el('renameBox').classList.toggle('flex', on);
+            el('fileSelect').classList.toggle('hidden', on); el('btnRename').classList.toggle('hidden', on);
+            if (on) { el('renameInput').setCustomValidity(''); el('renameInput').value = data.now.replace(/\.af$/, ''); el('renameInput').focus(); el('renameInput').select(); }
+        }
+        function renameFile() {
+            const input = document.getElementById('renameInput'), old = data.now;
+            const base = input.value.trim().replace(/\.af$/i, ''), name = base + '.af';
+            const fail = msg => { input.setCustomValidity(msg); input.reportValidity(); document.getElementById('saveStatus').textContent = '⚠ ' + msg; };
+            if (!/^[\w-]+$/.test(base)) return fail('Pakai huruf, angka, _ atau -');
+            if (name !== old && Object.hasOwn(data.files, name)) return fail('Nama sudah dipakai');
+            if (name !== old) {
+                const rows = codeEditor.value.split('\n');
+                if (rows[0].trim() === '$' + old) rows[0] = '$' + name;
+                data.files = Object.fromEntries(Object.entries(data.files).map(([k, v]) => k === old ? [name, rows.join('\n')] : [k, v]));
+                openFile(name);
+            }
+            showRename(false);
+        }
+        addEventListener('pagehide', save);
+        document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
+
+        const PALETTE = ['#f87171','#fbbf24','#34d399','#60a5fa','#c084fc','#f472b6','#22d3ee','#fb923c','#a3e635','#818cf8'];
+        let varColors = {};
+        const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        const color = n => Object.hasOwn(varColors, n) ? `<span style="color:${varColors[n]}">${n}</span>` : n;
+        const KEYS = { printl:'#fbbf24', printn:'#38bdf8', inputt:'#2dd4bf', inputn:'#818cf8', ifm:'#fb7185', upr:'#c084fc', udr:'#f472b6', elseb:'#fb923c', import:'#a3e635', grafik:'#a3e635', grafikb:'#a3e635', grafikl:'#a3e635' };
+        function paint(line) {
+            if (/^\s*\$[\w-]+\.af\s*$/.test(line)) return `<span style="color:#34d399">${esc(line)}</span>`;
+            if (line.trim().startsWith('#')) return `<span style="color:#64748b">${esc(line)}</span>`;
+            const m = line.match(/^(.*?\b(?:printl|inputt|inputn)\{)(.*)(\})(\s*)$/);
+            const words = s => esc(s).replace(/[A-Za-z_]\w*/g, w => Object.hasOwn(KEYS, w) ? `<span style="color:${KEYS[w]}">${w}</span>` : color(w));
+            const html = m ? words(m[1]) + esc(m[2]).replace(/\{([A-Za-z_]\w*)\}/g, (_, n) => `{${color(n)}}`) + m[3] : words(line);
+            return html || '&nbsp;';
+        }
+
+        // Render nomor baris dan sorotan merah backdrop secara sinkron
+        function renderEditorOverlays() {
+            const rows = codeEditor.value.split('\n');
+            varColors = {};
+            rows.forEach(l => { const m = l.match(/^\s*([A-Za-z_]\w*)\s*\//); if (m && !(m[1] in varColors)) varColors[m[1]] = PALETTE[Object.keys(varColors).length % PALETTE.length]; });
+            const totalLines = codeEditor.value.split('\n').length;
+            let gutterHtml = '';
+            let backdropHtml = '';
+
+            for (let i = 1; i <= totalLines; i++) {
+                const isErr = errorLinesSet.has(i);
+                if (isErr) {
+                    gutterHtml += `<div class="pr-2 pl-1 flex items-center justify-end gap-1 bg-rose-500/20 text-rose-400 font-bold" title="Baris ${i} memiliki error"><span>!</span><span>${i}</span></div>`;
+                    backdropHtml += `<div class="w-full error-line-bg">${paint(rows[i - 1])}</div>`;
+                } else {
+                    gutterHtml += `<div class="pr-2 pl-1 text-slate-500">${i}</div>`;
+                    backdropHtml += `<div class="w-full normal-line-bg">${paint(rows[i - 1])}</div>`;
+                }
+            }
+
+            save();
+            lineNumbers.innerHTML = gutterHtml;
+            highlightBackdrop.innerHTML = backdropHtml;
+
+            // Update badge jumlah error di tab bar editor
+            if (errorLinesSet.size > 0) {
+                errorBadge.textContent = `${errorLinesSet.size} Error`;
+                errorBadge.classList.remove('hidden');
+            } else {
+                errorBadge.classList.add('hidden');
+            }
+        }
+
+        // Sinkronisasi scroll antara textarea, nomor baris, dan backdrop highlight
+        function syncScroll() {
+            lineNumbers.scrollTop = codeEditor.scrollTop;
+            highlightBackdrop.scrollTop = codeEditor.scrollTop;
+            highlightBackdrop.scrollLeft = codeEditor.scrollLeft;
+        }
+        codeEditor.addEventListener('scroll', syncScroll);
+
+        // Lompatkan fokus kursor ke nomor baris tertentu
+        function jumpToLine(lineNo) {
+            const lines = codeEditor.value.split('\n');
+            if (lineNo < 1 || lineNo > lines.length) return;
+            let charIndex = 0;
+            for (let i = 0; i < lineNo - 1; i++) {
+                charIndex += lines[i].length + 1;
+            }
+            const lineLen = lines[lineNo - 1].length;
+            codeEditor.focus();
+            codeEditor.setSelectionRange(charIndex, charIndex + lineLen);
+            // Geser scroll agar baris terlihat jelas
+            const lineHeight = 25.6; // ~1.6rem
+            codeEditor.scrollTop = Math.max(0, (lineNo - 3) * lineHeight);
+            syncScroll();
+            updateCursorPosition();
+        }
+
+        // Menyisipkan teks tepat di posisi kursor editor
+        function insertAtCursor(text, cursorOffset = 0) {
+            const start = codeEditor.selectionStart;
+            const end = codeEditor.selectionEnd;
+            const before = codeEditor.value.substring(0, start);
+            const after = codeEditor.value.substring(end);
+
+            codeEditor.value = before + text + after;
+            const newPos = start + text.length + cursorOffset;
+            codeEditor.selectionStart = newPos;
+            codeEditor.selectionEnd = newPos;
+            codeEditor.focus();
+            clearErrorHighlights();
+            renderEditorOverlays();
+            updateCursorPosition();
+        }
+
+        // Hapus sorotan error sementara ketika pengguna mulai mengedit kode
+        function clearErrorHighlights() {
+            if (errorLinesSet.size > 0) {
+                errorLinesSet.clear();
+            }
+        }
+
+        // Memperbarui indikator baris & kolom kursor
+        function updateCursorPosition() {
+            const pos = codeEditor.selectionStart;
+            const textUntilCursor = codeEditor.value.substring(0, pos);
+            const lines = textUntilCursor.split('\n');
+            cursorStatus.textContent = `Baris ${lines.length}, Kolom ${lines[lines.length - 1].length + 1}`;
+        }
+
+        // Mendukung Tab (4 spasi) dan Ctrl+Enter (Jalankan)
+        codeEditor.addEventListener('keydown', (e) => {
+            if (e.key === 'Tab') {
+                e.preventDefault();
+                insertAtCursor('    ', 0);
+            } else if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') {
+                e.preventDefault();
+                runAffCode();
+            }
+        });
+
+        codeEditor.addEventListener('input', () => {
+            clearErrorHighlights();
+            renderEditorOverlays();
+            updateCursorPosition();
+        });
+        codeEditor.addEventListener('click', updateCursorPosition);
+        codeEditor.addEventListener('keyup', updateCursorPosition);
+
+        // Fungsi helper untuk menambahkan baris ke panel Output
+        function appendOutput(text, type = 'normal', lineNum = null) {
+            const row = document.createElement('div');
+            if (type === 'error') {
+                if (lineNum !== null) {
+                    errorLinesSet.add(lineNum);
+                }
+                row.className = 'p-2.5 rounded-lg bg-rose-950/60 border border-rose-500/40 text-rose-200 text-xs flex flex-col gap-1.5';
+                const header = document.createElement('div');
+                header.className = 'flex items-center justify-between gap-2';
+
+                const badge = document.createElement('span');
+                badge.className = 'font-semibold text-rose-300 flex items-center gap-1.5';
+                badge.textContent = lineNum ? `✕ Error di Baris ${lineNum}` : '✕ Error';
+                header.appendChild(badge);
+
+                if (lineNum !== null) {
+                    const jumpBtn = document.createElement('button');
+                    jumpBtn.type = 'button';
+                    jumpBtn.textContent = 'Lihat baris';
+                    jumpBtn.className = 'px-2 py-0.5 rounded bg-rose-500/20 hover:bg-rose-500/40 text-rose-200 border border-rose-500/30 transition text-[11px] font-medium';
+                    jumpBtn.addEventListener('click', () => jumpToLine(lineNum));
+                    header.appendChild(jumpBtn);
+                }
+
+                const msg = document.createElement('p');
+                msg.className = 'font-sans text-rose-200/90 leading-relaxed';
+                msg.textContent = text;
+
+                row.appendChild(header);
+                row.appendChild(msg);
+            } else if (type === 'header') {
+                row.className = 'text-emerald-400/90 text-xs border-b border-slate-800/70 pb-1';
+                row.textContent = text;
+            } else if (type === 'info') {
+                row.className = 'text-cyan-400/80 text-xs';
+                row.textContent = text;
+            } else if (type === 'note') {
+                row.className = 'text-amber-300/90 text-xs bg-amber-500/10 border border-amber-500/20 rounded px-2 py-1';
+                row.textContent = `Catatan: ${text}`;
+            } else {
+                row.className = 'text-slate-100 whitespace-pre-wrap break-words';
+                row.textContent = text;
+            }
+            outputLog.appendChild(row);
+            consoleView.scrollTop = consoleView.scrollHeight;
+        }
+
+        // Mengatur tampilan tombol Jalankan / Hentikan saat program berjalan
+        function setRunningState(running) {
+            isRunning = running;
+            if (running) {
+                btnStop.classList.remove('hidden');
+                btnStop.classList.add('flex');
+                execStatusText.textContent = 'Menunggu input di panel output...';
+                execStatusText.className = 'text-cyan-400 font-medium';
+            } else {
+                btnStop.classList.add('hidden');
+                btnStop.classList.remove('flex');
+            }
+        }
+
+        // Menghentikan eksekusi yang sedang menunggu input inline
+        function stopExecution() {
+            if (!isRunning) return;
+            activeRunId++;
+            if (typeof cancelPendingInput === 'function') {
+                const fn = cancelPendingInput;
+                cancelPendingInput = null;
+                fn();
+            }
+            setRunningState(false);
+            appendOutput('Program dihentikan oleh pengguna.', 'note');
+            execStatusText.textContent = 'Dihentikan';
+            execStatusText.className = 'text-amber-400 font-medium';
+        }
+
+        // Menampilkan kotak input inline langsung di dalam panel output/terminal
+        function requestInlineInput(promptMsg, type = 'text', runId) {
+            return new Promise((resolve) => {
+                const wrapper = document.createElement('div');
+                wrapper.className = 'flex items-center gap-2 bg-slate-900/90 border border-cyan-500/40 rounded-lg px-2.5 py-1.5 shadow-inner';
+
+                const label = document.createElement('span');
+                label.className = 'text-cyan-300 text-xs font-mono shrink-0';
+                label.textContent = promptMsg || (type === 'number' ? 'Masukkan angka: ' : 'Masukkan teks: ');
+
+                const input = document.createElement('input');
+                input.type = 'text';
+                input.inputMode = type === 'number' ? 'decimal' : 'text';
+                input.placeholder = type === 'number' ? 'ketik angka lalu Enter...' : 'ketik teks lalu Enter...';
+                input.className = 'flex-1 min-w-0 bg-transparent text-slate-100 text-sm font-mono focus:outline-none placeholder:text-slate-600';
+
+                const sendBtn = document.createElement('button');
+                sendBtn.type = 'button';
+                sendBtn.textContent = 'Kirim';
+                sendBtn.className = 'px-2.5 py-1 text-[11px] font-semibold rounded bg-emerald-500/20 hover:bg-emerald-500/35 text-emerald-300 border border-emerald-500/40 transition shrink-0';
+
+                let settled = false;
+
+                const finalize = (cancelled, value = '') => {
+                    if (settled) return;
+                    settled = true;
+                    cancelPendingInput = null;
+
+                    // Ubah baris input menjadi teks biasa seperti log terminal Python
+                    const logLine = document.createElement('div');
+                    logLine.className = 'font-mono text-sm flex flex-wrap items-center gap-1.5';
+                    const promptSpan = document.createElement('span');
+                    promptSpan.className = 'text-cyan-400/90';
+                    promptSpan.textContent = promptMsg || (type === 'number' ? '> ' : '> ');
+                    const valSpan = document.createElement('span');
+                    if (cancelled) {
+                        valSpan.className = 'text-slate-500 italic';
+                        valSpan.textContent = '(dibatalkan)';
+                    } else {
+                        valSpan.className = 'text-emerald-300 font-semibold';
+                        valSpan.textContent = value;
+                    }
+                    logLine.appendChild(promptSpan);
+                    logLine.appendChild(valSpan);
+                    wrapper.replaceWith(logLine);
+                    consoleView.scrollTop = consoleView.scrollHeight;
+
+                    if (cancelled || runId !== activeRunId) {
+                        resolve({ cancelled: true, value: '' });
+                    } else {
+                        resolve({ cancelled: false, value });
+                    }
+                };
+
+                const submit = () => {
+                    finalize(false, input.value);
+                };
+
+                sendBtn.addEventListener('click', submit);
+                input.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter') {
+                        e.preventDefault();
+                        submit();
+                    }
+                });
+
+                cancelPendingInput = () => finalize(true, '');
+
+                wrapper.appendChild(label);
+                wrapper.appendChild(input);
+                wrapper.appendChild(sendBtn);
+                outputLog.appendChild(wrapper);
+                consoleView.scrollTop = consoleView.scrollHeight;
+
+                // Aktifkan kursor secara otomatis di kotak input terminal
+                requestAnimationFrame(() => input.focus());
+            });
+        }
+
+        // Memeriksa keseimbangan kurung kurawal { dan } pada satu baris
+        function hasUnbalancedBraces(line) {
+            let depth = 0;
+            for (const ch of line) {
+                if (ch === '{') depth++;
+                else if (ch === '}') depth--;
+                if (depth < 0) return true;
+            }
+            return depth !== 0;
+        }
+
+        const isMath = s => /[+#]|\s-\s|\d\s*-|^-/.test(s);
+        function calc(src, vars) {
+            const t = src.match(/\d+(\.\d+)?|[A-Za-z_]\w*|\S/g) || []; let i = 0;
+            const atom = () => { const x = t[i++];
+                if (x === '-') return -atom();
+                if (/^\d/.test(x || '')) return Number(x);
+                if (/^[A-Za-z_]/.test(x || '')) {
+                    if (!(x in vars)) throw `Variabel "${x}" belum didefinisikan.`;
+                    if (String(vars[x]).trim() === '' || isNaN(vars[x])) throw `Variabel "${x}" bukan angka.`;
+                    return Number(vars[x]); }
+                throw `Hitungan "${src}" salah atau belum lengkap.`; };
+            const mul = () => { let v = atom(); while (t[i] === '#') { i++; v *= atom(); } return v; };
+            let v = mul();
+            while (t[i] === '+' || t[i] === '-') v = t[i++] === '+' ? v + mul() : v - mul();
+            if (i < t.length) throw `Simbol "${t[i]}" tidak dikenali dalam hitungan.`;
+            return Math.round(v * 1e10) / 1e10;
+        }
+
+        const emptyChart = () => { chartView.innerHTML = '<p class="text-xs text-slate-500 italic text-center">Belum ada grafik. Tulis import grafikb lalu grafikb{...}, atau import grafikl lalu grafikl{...}.</p>'; };
+        function drawChart(type, data) {
+            const vals = data.map(d => d.v), max = Math.max(0, ...vals), min = Math.min(0, ...vals), span = max - min || 1;
+            const W = Math.max(300, data.length * 60), step = (W - 20) / data.length;
+            const x = i => 10 + step * i + step / 2, y = v => 20 + (max - v) / span * 130;
+            let s = `<line x1="10" x2="${W - 10}" y1="${y(0)}" y2="${y(0)}" stroke="#475569"/>`;
+            if (type === 'l') s += `<polyline fill="none" stroke="#34d399" stroke-width="2.5" points="${data.map((d, i) => `${x(i)},${y(d.v)}`).join(' ')}"/>`;
+            data.forEach((d, i) => {
+                const c = varColors[d.n] || PALETTE[i % PALETTE.length];
+                s += type === 'b'
+                    ? `<rect x="${x(i) - 16}" y="${Math.min(y(d.v), y(0))}" width="32" height="${Math.abs(y(d.v) - y(0))}" rx="4" fill="${c}"/>`
+                    : `<circle cx="${x(i)}" cy="${y(d.v)}" r="4" fill="${c}"/>`;
+                s += `<text x="${x(i)}" y="${y(d.v) - 6}" fill="#e2e8f0" font-size="11" text-anchor="middle">${d.v}</text><text x="${x(i)}" y="178" fill="#94a3b8" font-size="11" text-anchor="middle">${esc(d.n)}</text>`;
+            });
+            const box = document.createElement('div'); box.className = 'bg-slate-900 border border-slate-800 rounded-xl p-2 shrink-0';
+            box.style.overflowX = 'auto';
+            box.innerHTML = `<svg viewBox="0 0 ${W} 185" style="width:100%;min-width:${W}px;max-height:260px">${s}</svg>`;
+            chartView.appendChild(box);
+        }
+
+        // Interpreter AffCode JavaScript (Async untuk input inline di terminal)
+        async function runAffCode() {
+            // Hentikan eksekusi sebelumnya jika masih berjalan
+            if (isRunning) {
+                activeRunId++;
+                if (typeof cancelPendingInput === 'function') {
+                    const fn = cancelPendingInput;
+                    cancelPendingInput = null;
+                    fn();
+                }
+            }
+
+            const runId = ++activeRunId;
+            const startTime = performance.now();
+            const rawLines = codeEditor.value.split('\n');
+            const variables = {};
+            const grafikAktif = new Set(); let adaGrafik = false;
+            emptyChart();
+            let errorCount = 0;
+
+            // Reset tampilan output & sorotan error
+            errorLinesSet.clear();
+            outputLog.innerHTML = '';
+            varsList.innerHTML = '';
+            varsBox.classList.add('hidden');
+            switchTab('console');
+            setRunningState(true);
+
+            const recordError = (msg, lineNo) => {
+                appendOutput(msg, 'error', lineNo);
+                errorCount++;
+            };
+
+            // Interpolasi variabel {namaVar} di dalam string printl
+            const interpolateVars = (text, lineNo) => {
+                return text.replace(/\{([a-zA-Z_]\w*)\}/g, (match, vName) => {
+                    if (vName in variables) {
+                        return String(variables[vName]);
+                    }
+                    recordError(`Variabel "${vName}" belum didefinisikan sebelum dipakai di dalam printl{...}.`, lineNo);
+                    return match;
+                });
+            };
+
+            // Mengeksekusi satu baris perintah (statement) secara async
+            const executeStatement = async (trimmed, lineNo) => {
+                if (runId !== activeRunId) return;
+                const im = trimmed.match(/^import\s+grafik([bl])$/);
+                if (im) { grafikAktif.add(im[1]); return; }
+                const g = trimmed.match(/^grafik([bl])\{(.*)\}$/);
+                if (g) {
+                    try {
+                        if (!grafikAktif.has(g[1])) throw `Tulis "import grafik${g[1]}" dulu sebelum membuat grafik.`;
+                        const data = g[2].split(',').map(s => ({ n: s.trim(), v: calc(s.trim(), variables) }));
+                        if (!adaGrafik) chartView.innerHTML = '';
+                        adaGrafik = true;
+                        drawChart(g[1], data);
+                        switchTab('chart');
+                        appendOutput('Grafik dibuat. Lihat tab Grafik.', 'info');
+                    } catch (e) { recordError(String(e), lineNo); }
+                    return;
+                }
+                // printn{hitungan} dan var / hitungan
+                const pn = trimmed.match(/^(?:([A-Za-z_]\w*)\s*\/\s*)?printn\{(.*)\}$/);
+                const as = trimmed.match(/^([A-Za-z_]\w*)\s*\/\s*(?!input|print|["'])(.+)$/);
+                const hit = pn && isMath(pn[2].trim()) ? pn : as && isMath(as[2].trim()) ? as : null;
+                if (hit && runId === activeRunId) {
+                    try {
+                        const val = calc(hit[2].trim(), variables);
+                        if (hit[1]) variables[hit[1]] = val;
+                        appendOutput(hit === pn ? String(val) : `${hit[1]} ← ${val}`, hit === pn ? 'normal' : 'info');
+                    } catch (e) { recordError(String(e), lineNo); }
+                    return;
+                }
+                if (runId !== activeRunId) return;
+                // Abaikan baris kosong dan komentar
+                if (trimmed === '' || trimmed.startsWith('#')) return;
+
+                // Cek keseimbangan kurung kurawal
+                if (hasUnbalancedBraces(trimmed)) {
+                    recordError('Kurung kurawal "{" dan "}" tidak seimbang atau belum ditutup dengan benar.', lineNo);
+                    return;
+                }
+
+                // 1. Header file: $main.af, $tes.af, dll.
+                if (/^\$[a-zA-Z0-9_-]+\.af$/.test(trimmed)) {
+                    appendOutput(`Menjalankan berkas AffCode (${trimmed})...`, 'header');
+                    return;
+                }
+
+                // 2. Assignment + inputt: <var> / inputt{<pesan>}
+                const assignInputT = trimmed.match(/^([a-zA-Z_]\w*)\s*\/\s*inputt\{(.*)\}$/);
+                if (assignInputT) {
+                    const [, varName, promptMsg] = assignInputT;
+                    const res = await requestInlineInput(promptMsg, 'text', runId);
+                    if (res.cancelled || runId !== activeRunId) return;
+                    variables[varName] = res.value;
+                    return;
+                }
+
+                // 3. Assignment + inputn: <var> / inputn{<pesan>}
+                const assignInputN = trimmed.match(/^([a-zA-Z_]\w*)\s*\/\s*inputn\{(.*)\}$/);
+                if (assignInputN) {
+                    const [, varName, promptMsg] = assignInputN;
+                    const res = await requestInlineInput(promptMsg, 'number', runId);
+                    if (res.cancelled || runId !== activeRunId) return;
+                    const rawInput = res.value;
+                    if (rawInput.trim() === '') {
+                        recordError(`Input angka untuk "${varName}" tidak boleh kosong.`, lineNo);
+                        return;
+                    }
+                    const numVal = Number(rawInput.trim());
+                    if (isNaN(numVal)) {
+                        recordError(`Input "${rawInput}" untuk "${varName}" bukan angka valid. Gunakan inputn hanya untuk angka.`, lineNo);
+                        return;
+                    }
+                    variables[varName] = numVal;
+                    return;
+                }
+
+                // 4. Assignment + printl: <var> / printl{<teks>}
+                const assignPrintL = trimmed.match(/^([a-zA-Z_]\w*)\s*\/\s*printl\{(.*)\}$/);
+                if (assignPrintL) {
+                    const [, varName, textVal] = assignPrintL;
+                    const resolved = interpolateVars(textVal, lineNo);
+                    variables[varName] = resolved;
+                    appendOutput(resolved, 'normal');
+                    return;
+                }
+
+                // 5. Assignment + printn: <var> / printn{<angka|var>}
+                const assignPrintN = trimmed.match(/^([a-zA-Z_]\w*)\s*\/\s*printn\{(.*)\}$/);
+                if (assignPrintN) {
+                    const [, varName, rawVal] = assignPrintN;
+                    const valStr = rawVal.trim();
+                    if (valStr === '') {
+                        recordError('printn{} tidak boleh kosong. Masukkan angka atau nama variabel angka.', lineNo);
+                        return;
+                    }
+                    let numVal;
+                    if (valStr in variables) {
+                        numVal = Number(variables[valStr]);
+                    } else if (/^-?\d+(\.\d+)?$/.test(valStr)) {
+                        numVal = Number(valStr);
+                    } else {
+                        recordError(`Nilai "${rawVal}" pada printn bukan angka yang valid dan bukan variabel yang tersimpan.`, lineNo);
+                        return;
+                    }
+                    if (isNaN(numVal)) {
+                        recordError(`Variabel "${valStr}" tidak berisi angka valid.`, lineNo);
+                        return;
+                    }
+                    variables[varName] = numVal;
+                    appendOutput(String(numVal), 'normal');
+                    return;
+                }
+
+                // 6. printl{<teks>} langsung
+                const directPrintL = trimmed.match(/^printl\{(.*)\}$/);
+                if (directPrintL) {
+                    const resolved = interpolateVars(directPrintL[1], lineNo);
+                    appendOutput(resolved, 'normal');
+                    return;
+                }
+
+                // 7. printn{<angka|var>} langsung
+                const directPrintN = trimmed.match(/^printn\{(.*)\}$/);
+                if (directPrintN) {
+                    const valStr = directPrintN[1].trim();
+                    if (valStr === '') {
+                        recordError('printn{} tidak boleh kosong. Masukkan angka atau nama variabel.', lineNo);
+                        return;
+                    }
+                    if (valStr in variables) {
+                        appendOutput(String(variables[valStr]), 'normal');
+                    } else if (/^-?\d+(\.\d+)?$/.test(valStr)) {
+                        appendOutput(valStr, 'normal');
+                    } else {
+                        recordError(`"${valStr}" pada printn bukan angka valid dan variabel "${valStr}" belum didefinisikan.`, lineNo);
+                    }
+                    return;
+                }
+
+                // 8. Assignment biasa: <var> / <nilai>
+                const simpleAssign = trimmed.match(/^([a-zA-Z_]\w*)\s*\/\s*(.+)$/);
+                if (simpleAssign) {
+                    const [, varName, rawExpr] = simpleAssign;
+                    const expr = rawExpr.trim();
+                    if (expr in variables) {
+                        variables[varName] = variables[expr];
+                    } else if (/^-?\d+(\.\d+)?$/.test(expr)) {
+                        variables[varName] = Number(expr);
+                    } else if ((expr.startsWith('"') && expr.endsWith('"')) || (expr.startsWith("'") && expr.endsWith("'"))) {
+                        variables[varName] = expr.slice(1, -1);
+                    } else if (expr.startsWith('inputt') || expr.startsWith('inputn') || expr.startsWith('printl') || expr.startsWith('printn')) {
+                        recordError(`Format perintah "${expr}" tidak lengkap. Pastikan memakai kurung kurawal {...}.`, lineNo);
+                        return;
+                    } else {
+                        variables[varName] = expr;
+                    }
+                    appendOutput(`${varName} ← ${typeof variables[varName] === 'number' ? variables[varName] : `"${variables[varName]}"`}`, 'info');
+                    return;
+                }
+
+                // Deteksi kesalahan umum agar pesan error membantu
+                if (/^if\s+/.test(trimmed)) {
+                    recordError('Gunakan "ifm", bukan "if". Di AffCode kata kunci kondisi adalah "ifm".', lineNo);
+                    return;
+                }
+                if (/^else\b/.test(trimmed) && !/^elseb\b/.test(trimmed)) {
+                    recordError('Gunakan "elseb:", bukan "else". Di AffCode kata kunci alternatif adalah "elseb:".', lineNo);
+                    return;
+                }
+                if (/^print\s*[\(\{]/.test(trimmed)) {
+                    recordError('Gunakan "printl{...}" untuk teks atau "printn{...}" untuk angka, bukan "print".', lineNo);
+                    return;
+                }
+                if (/^input\s*[\(\{]/.test(trimmed)) {
+                    recordError('Gunakan "inputt{...}" untuk input teks atau "inputn{...}" untuk input angka.', lineNo);
+                    return;
+                }
+                if (trimmed.startsWith('{') && trimmed.endsWith('}')) {
+                    recordError('Teks di dalam {...} tidak memiliki perintah cetak. Tambahkan "printl" di depannya, contoh: printl{...}.', lineNo);
+                    return;
+                }
+
+                recordError(`Perintah atau sintaks tidak dikenali: "${trimmed}".`, lineNo);
+            };
+
+            // Loop utama baris demi baris
+            let i = 0;
+            while (i < rawLines.length && runId === activeRunId) {
+                const rawLine = rawLines[i];
+                const trimmed = rawLine.trim();
+                const lineNo = i + 1;
+
+                if (trimmed === '' || trimmed.startsWith('#')) {
+                    i++;
+                    continue;
+                }
+
+                // Deteksi salah ketik "if " (seharusnya "ifm ")
+                if (/^if\s+/.test(trimmed)) {
+                    recordError('Gunakan "ifm", bukan "if". Contoh benar: ifm umur / upr{18}:', lineNo);
+                    // Lewati blok berindentasi agar tidak memicu error berantai pada baris dalamnya
+                    const baseIndent = rawLine.search(/\S/);
+                    i++;
+                    while (i < rawLines.length) {
+                        const nt = rawLines[i].trim();
+                        if (nt === '') { i++; continue; }
+                        if (rawLines[i].search(/\S/) > baseIndent) { i++; } else { break; }
+                    }
+                    if (i < rawLines.length && rawLines[i].trim() === 'elseb:') {
+                        const eIndent = rawLines[i].search(/\S/);
+                        i++;
+                        while (i < rawLines.length) {
+                            const nt = rawLines[i].trim();
+                            if (nt === '') { i++; continue; }
+                            if (rawLines[i].search(/\S/) > eIndent) { i++; } else { break; }
+                        }
+                    }
+                    continue;
+                }
+
+                // Deteksi blok ifm
+                if (trimmed.startsWith('ifm ') || trimmed === 'ifm') {
+                    if (hasUnbalancedBraces(trimmed)) {
+                        recordError('Kurung kurawal "{" dan "}" pada kondisi ifm tidak seimbang.', lineNo);
+                        i++;
+                        continue;
+                    }
+
+                    const ifMatch = trimmed.match(/^ifm\s+([a-zA-Z_]\w*)\s*\/\s*(udr|upr)\{([^}]+)\}\s*:$/);
+                    if (!ifMatch) {
+                        let hint = 'Format ifm tidak lengkap. Contoh benar: ifm umur / upr{18}:';
+                        if (!trimmed.endsWith(':')) {
+                            hint = 'Kondisi ifm kurang tanda titik dua ":" di akhir baris. Contoh: ifm umur / upr{18}:';
+                        } else if (!trimmed.includes('/')) {
+                            hint = 'Kondisi ifm kurang tanda "/". Contoh: ifm umur / upr{18}:';
+                        } else if (!/(upr|udr)\{/.test(trimmed)) {
+                            hint = 'Kondisi ifm harus memakai "upr{angka}" atau "udr{angka}".';
+                        }
+                        recordError(hint, lineNo);
+                        i++;
+                        continue;
+                    }
+
+                    const [, varName, op, rawTarget] = ifMatch;
+                    const targetNum = Number(rawTarget.trim());
+                    let canEvaluate = true;
+
+                    if (!(varName in variables)) {
+                        recordError(`Variabel "${varName}" belum didefinisikan sebelum dipakai pada kondisi ifm.`, lineNo);
+                        canEvaluate = false;
+                    } else if (isNaN(Number(variables[varName]))) {
+                        recordError(`Variabel "${varName}" bukan angka sehingga tidak dapat dibandingkan dengan ${op}{${rawTarget}}.`, lineNo);
+                        canEvaluate = false;
+                    }
+
+                    if (isNaN(targetNum) || rawTarget.trim() === '') {
+                        recordError(`Batas kondisi "${rawTarget}" pada ${op}{...} harus berupa angka valid.`, lineNo);
+                        canEvaluate = false;
+                    }
+
+                    const conditionMet = canEvaluate
+                        ? (op === 'udr' ? Number(variables[varName]) < targetNum : Number(variables[varName]) > targetNum)
+                        : false;
+
+                    // Kumpulkan baris blok ifm yang berindentasi
+                    const ifIndent = rawLine.search(/\S/);
+                    const ifBlock = [];
+                    i++;
+                    while (i < rawLines.length) {
+                        const nextRaw = rawLines[i];
+                        const nextTrim = nextRaw.trim();
+                        if (nextTrim === '') { i++; continue; }
+                        if (nextRaw.search(/\S/) > ifIndent) {
+                            ifBlock.push({ text: nextTrim, lineNo: i + 1 });
+                            i++;
+                        } else {
+                            break;
+                        }
+                    }
+
+                    // Kumpulkan blok elseb: jika ada
+                    const elseBlock = [];
+                    if (i < rawLines.length && rawLines[i].trim() === 'elseb:') {
+                        const elseIndent = rawLines[i].search(/\S/);
+                        i++;
+                        while (i < rawLines.length) {
+                            const nextRaw = rawLines[i];
+                            const nextTrim = nextRaw.trim();
+                            if (nextTrim === '') { i++; continue; }
+                            if (nextRaw.search(/\S/) > elseIndent) {
+                                elseBlock.push({ text: nextTrim, lineNo: i + 1 });
+                                i++;
+                            } else {
+                                break;
+                            }
+                        }
+                    }
+
+                    if (canEvaluate) {
+                        const activeBlock = conditionMet ? ifBlock : elseBlock;
+                        for (const stmt of activeBlock) {
+                            if (runId !== activeRunId) break;
+                            await executeStatement(stmt.text, stmt.lineNo);
+                        }
+                    }
+                    continue;
+                }
+
+                // elseb: tanpa ifm sebelumnya
+                if (trimmed === 'elseb:' || trimmed === 'elseb') {
+                    recordError('Ditemukan "elseb:" tanpa blok "ifm ...:" sebelumnya.', lineNo);
+                    i++;
+                    continue;
+                }
+
+                // Jalankan statement biasa
+                await executeStatement(trimmed, lineNo);
+                i++;
+            }
+
+            if (runId !== activeRunId) return;
+            setRunningState(false);
+
+            // Perbarui sorotan baris merah pada editor & nomor baris
+            renderEditorOverlays();
+
+            // Tampilkan ringkasan variabel tersimpan
+            const varEntries = Object.entries(variables);
+            if (varEntries.length > 0) {
+                varsBox.classList.remove('hidden');
+                varEntries.forEach(([k, v]) => {
+                    const chip = document.createElement('span');
+                    chip.className = 'px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 font-mono text-xs text-slate-200';
+                    const typeColor = typeof v === 'number' ? 'text-sky-400' : 'text-amber-400';
+                    chip.innerHTML = `<span style="color:${varColors[k] || '#94a3b8'}">${k}</span> / <span class="${typeColor}">${typeof v === 'number' ? v : `"${v}"`}</span>`;
+                    varsList.appendChild(chip);
+                });
+            }
+
+            if (outputLog.innerHTML === '') {
+                outputLog.innerHTML = '<p class="text-slate-500 italic">Program selesai tanpa output.</p>';
+            }
+
+            const elapsed = (performance.now() - startTime).toFixed(2);
+            execTime.textContent = `${elapsed} ms`;
+            if (errorCount > 0) {
+                execStatusText.textContent = `Ditemukan ${errorCount} error (lihat baris merah)`;
+                execStatusText.className = 'text-rose-400 font-medium';
+            } else {
+                execStatusText.textContent = 'Berhasil dijalankan';
+                execStatusText.className = 'text-emerald-400 font-medium';
+            }
+        }
+
+        // Berpindah tab Output / Grafik
+        function switchTab(tab) {
+            if (tab === 'console') {
+                consoleView.classList.remove('hidden');
+                chartView.classList.add('hidden');
+                chartView.classList.remove('flex');
+                tabConsole.className = 'px-3.5 py-2 text-xs font-semibold rounded-t-lg border-t border-l border-r border-slate-800 bg-slate-900 text-emerald-400 flex items-center gap-1.5 transition';
+                tabChart.className = 'px-3.5 py-2 text-xs font-medium rounded-t-lg border-t border-l border-r border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-1.5 transition';
+            } else {
+                consoleView.classList.add('hidden');
+                chartView.classList.remove('hidden');
+                chartView.classList.add('flex');
+                tabChart.className = 'px-3.5 py-2 text-xs font-semibold rounded-t-lg border-t border-l border-r border-slate-800 bg-slate-900 text-cyan-400 flex items-center gap-1.5 transition';
+                tabConsole.className = 'px-3.5 py-2 text-xs font-medium rounded-t-lg border-t border-l border-r border-transparent text-slate-400 hover:text-slate-200 flex items-center gap-1.5 transition';
+            }
+        }
+
+        // Event listener tombol
+        btnRun.addEventListener('click', runAffCode);
+        btnStop.addEventListener('click', stopExecution);
+        btnClearOutput.addEventListener('click', () => {
+            if (isRunning) stopExecution();
+            outputLog.innerHTML = '<p class="text-slate-500 italic">Output dibersihkan. Klik "Jalankan" untuk menjalankan ulang.</p>';
+            varsBox.classList.add('hidden');
+            execStatusText.textContent = 'Siap dijalankan';
+            execStatusText.className = 'text-slate-400';
+            execTime.textContent = '- ms';
+        });
+        btnReset.addEventListener('click', () => {
+            data.files[data.now] = codeEditor.value;
+            data.files['tes.af'] = DEFAULT_CODE;
+            openFile('tes.af');
+            clearErrorHighlights();
+            renderEditorOverlays();
+            updateCursorPosition();
+            outputLog.innerHTML = '<p class="text-slate-500 italic">Kode contoh "$tes.af" dimuat. Klik "Jalankan" untuk mencoba.</p>';
+            varsBox.classList.add('hidden');
+            execStatusText.textContent = 'Siap dijalankan';
+            execStatusText.className = 'text-slate-400';
+            execTime.textContent = '- ms';
+        });
+        btnClear.addEventListener('click', () => {
+            codeEditor.value = '';
+            clearErrorHighlights();
+            renderEditorOverlays();
+            outputLog.innerHTML = '<p class="text-slate-500 italic">Editor dibersihkan. Tulis kode AffCode lalu klik "Jalankan".</p>';
+            varsBox.classList.add('hidden');
+            execStatusText.textContent = 'Siap dijalankan';
+            execStatusText.className = 'text-slate-400';
+            execTime.textContent = '- ms';
+            updateCursorPosition();
+            codeEditor.focus();
+        });
+
+        tabConsole.addEventListener('click', () => switchTab('console'));
+        tabChart.addEventListener('click', () => switchTab('chart'));
+
+        btnToggleCheatsheet.addEventListener('click', () => {
+            cheatsheetPanel.classList.toggle('hidden');
+        });
+        btnCloseCheatsheet.addEventListener('click', () => {
+            cheatsheetPanel.classList.add('hidden');
+        });
+
+        // Inisialisasi awal saat halaman dibuka
+        window.addEventListener('DOMContentLoaded', () => {
+            initQuickToolbar();
+            data = store.get() || { files: { 'tes.af': DEFAULT_CODE }, now: 'tes.af' };
+            openFile(data.now);
+            emptyChart();
+            document.getElementById('fileSelect').addEventListener('change', e => { save(); openFile(e.target.value); });
+            document.getElementById('btnRename').addEventListener('click', () => showRename(true));
+            document.getElementById('renameOk').addEventListener('click', renameFile);
+            document.getElementById('renameCancel').addEventListener('click', () => showRename(false));
+            document.getElementById('renameInput').addEventListener('input', e => e.target.setCustomValidity(''));
+            document.getElementById('renameInput').addEventListener('keydown', e => { if (e.key === 'Enter') renameFile(); });
+            document.getElementById('btnNew').addEventListener('click', () => { save(); newFile(); });
+        });
+    </script>
+</body>
+</html>
